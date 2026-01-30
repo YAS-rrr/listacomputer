@@ -32,12 +32,12 @@ public class computer{
         this.capacitaRAM = capacitaRAM;
     }
 
-    public int compareto(computer computer){
+    public int compareTo(computer computer){
         return Integer.compare(this.capacitaRAM, computer.capacitaRAM);
     }
 
     @Override
     public String toString(){
-        return "Marca: " + marca + ", Processore: " + processore + ", Capacità RAM: " + capacitaRAM   + "GB di RAM";
+        return /*"Marca: " + marca + ", Processore: " + processore + ", Capacità RAM: " +*/ capacitaRAM   + "GB di RAM";
     }
 }

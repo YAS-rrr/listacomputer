@@ -65,7 +65,7 @@ public class lista{
     public void eliminazionediuncomputer(nodo n){
         cursor = head;
         for(int i = 0; i < size; i++){
-          while(cursor != null && cursor.getNext() != null && cursor.getNext().getComputer().compareto(n.getComputer()) == 0){
+          while(cursor != null && cursor.getNext() != null && cursor.getNext().getComputer().compareTo(n.getComputer()) == 0){
                 cursor.setNext(cursor.getNext().getNext());
                 size--;
             }
@@ -93,7 +93,7 @@ public class lista{
     public int  ricerca(nodo n){
         cursor = head;
         for(int i = 0; i < size; i++){
-            if(cursor.getComputer().compareto(n.getComputer()) == 0){
+            if(cursor.getComputer().compareTo(n.getComputer()) == 0){
                 return i;
             }
             cursor = cursor.getNext();
@@ -109,7 +109,7 @@ public class lista{
         String result = "";
         cursor = head;
         while (cursor != null) {
-            result += cursor.getValore() + " ";
+            result += cursor.getComputer().toString() + " ";
             cursor = cursor.getNext();
         }
         return result.trim();
@@ -117,12 +117,13 @@ public class lista{
 
 
     public void inserimentoordinato (nodo n){
-        if (head == null || head.getComputer().compareto(n.getComputer()) > 0) {
+        if (head == null || head.getComputer().compareTo(n.getComputer()) > 0) {
+
             n.setNext(head);
             head = n;
         } else {
             cursor = head;
-            while (cursor.getNext() != null && cursor.getNext().getComputer().compareto(n.getComputer()) < 0) {
+            while (cursor.getNext() != null && cursor.getNext().getComputer().compareTo(n.getComputer()) < 0) {
                 cursor = cursor.getNext();
             }
             n.setNext(cursor.getNext());

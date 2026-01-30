@@ -12,11 +12,11 @@ private nodo next;
         this.next = next;
     }
 
-    public nodo getcomputer(){
+    public computer getComputer(){
         return computer;
     }
 
-    public void setcomputer(computer computer){
+    public void setComputer(computer computer){
         this.computer = computer;
     }
 
