@@ -25,6 +25,7 @@ public class main {
         l.inserimentoordinato(n5);
         l.inserimentoordinato(n22);
         l.inserimentoordinato(n6);
+
        
         System.out.println(l.visita());
        
@@ -32,6 +33,13 @@ public class main {
         System.out.println("dopo eliminazione completa");
         l.eliminazionediuncomputer(n6);
         System.out.println(l.visita());
+
+        if(l.lettura(7)== null){
+            System.out.println("indice non valido");
+        }
+        else{
+            System.out.println(l.lettura(7));
+        }
        
       
        }

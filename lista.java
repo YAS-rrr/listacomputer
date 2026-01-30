@@ -57,7 +57,7 @@ public class lista{
         if (cursor != null) {
             return cursor.toString();
         }
-        return "Indice non valido";
+        return null;
     }
 
 
